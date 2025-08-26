@@ -1,6 +1,6 @@
 # The Security Risk of Face Morphing in ID Manipulation: An Open Survey
 
-This repository contains the code and methodology used for the research paper, **"The Security Risk of Face Morphing in ID Manipulation: An Open Survey"** by Urs Buschauer, Gleb Rostanin, and Florian Kneip from Saarland University, Germany. The project investigates the vulnerability of identity documents to face morphing attacks.
+This repository contains the code and methodology used for the research paper, **"The Security Risk of Face Morphing in ID Manipulation: An Open Survey"**. The project investigates the vulnerability of identity documents to face morphing attacks.
 
 ---
 
@@ -33,6 +33,7 @@ The survey was designed to mimic an ID control situation. Participants were show
 * The survey had two sections, with each participant answering only one.
 * One section featured a "person 1" photo compared to a morphed photo, and the other featured a "person 2" photo compared to a morphed photo.
 * Each section included five validation questions to ensure the participant was paying attention and could correctly identify a match.
+![Methodology](./images/methodology.jpg)
 
 ### Validation Criterion
 
@@ -51,20 +52,12 @@ The study measured the **acceptance rate (ar)**, defined as the percentage of pa
 
 The research concluded that face morphing poses a **high security risk** and that extended research is required to address this issue. While new laws aim to improve the situation, the vulnerability remains.
 
----
-
-## 📁 Repository Contents
-
-* `code/`: Contains the StyleGAN2 code used for machine learning morphing.
-* `data/`: Includes the original face pairs and the generated morphed images.
-* `survey/`: Contains the structure and questions from the Google Forms survey.
-* `results/`: Data and charts from the survey results, including the graph from page 13 of the presentation.
+![Results](./images/statistics.png)
 
 ---
 
 ## 📝 References
 
-* Jeff Heaton (2021) SyleGAN2 Morph Between Two REAL Image.
-* Generated Photos (2021).
-* Google (2021) Google Forms.
+* Jeff Heaton [SyleGAN2 Morph Between Two REAL Image](https://github.com/jeffheaton/stylegan2-toys)  (2021).
+* [Generated Photos](https://generated.photos/faces) (2021).
 * Tero Karras et al. (2020) Analyzing and Improving the Image Quality of StyleGAN.
